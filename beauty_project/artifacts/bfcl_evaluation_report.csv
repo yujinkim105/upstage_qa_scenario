@@ -1,0 +1,15 @@
+id,correct_function_name,valid_arguments,no_hallucinated_calls,pass,num_turns,total_tool_calls
+1,True,True,True,True,2,2
+2,True,True,True,True,3,3
+3,True,True,True,True,4,4
+4,True,True,True,True,4,4
+5,True,True,True,True,2,2
+101,True,True,True,True,4,4
+102,True,True,True,True,4,4
+103,True,True,True,True,3,3
+104,True,True,True,True,3,3
+105,True,True,True,True,2,2
+201,True,True,True,True,1,1
+202,True,True,True,True,2,4
+301,True,True,True,True,2,2
+302,True,True,True,True,3,3
